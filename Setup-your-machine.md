@@ -5,12 +5,11 @@ This page explains how to install Python and the Jupyter editor in your machine.
 2. Download the most recent version of Python for your machine
 3. Install the downloaded package
 4. Test your Python installation
-   1. Open a terminal/command prompt
+   1. Open a terminal (Unix, Mac OS) or command prompt (Windows - just search for cmd)
    2. Type `python3 --version`
    3. You should get: `Python 3.8.2`
 
 ## Install Jupyter
-1. Open a terminal/command prompt and type 
-`python3 -m pip install jupyterlab`
-2. Launch jupyter running from terminal/command prompt
-`jupyter notebook` 
+1. Open a terminal/command prompt 
+2. Intally jupyter typing `python3 -m pip install jupyterlab`
+2. Launch jupyter typing `jupyter notebook` 
