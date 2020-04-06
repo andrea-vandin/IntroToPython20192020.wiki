@@ -22,3 +22,4 @@ This page explains how to install Python and the Jupyter editor in your machine.
 2. Launch jupyter typing `jupyter notebook`
 3. A web browser should open showing something like
 ![A screenshot of jupyter](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter.PNG)
+4. Navigate to a folder of your choice. On the top right click on New->Python 3
