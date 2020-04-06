@@ -1,6 +1,6 @@
 This page explains how to install Python and the Jupyter editor in your machine.
 
-# Install Pyhton
+## Install Pyhton
 1. Visit the [download page of Python](https://www.python.org/downloads/)
 2. Download the most recent version of Python for your machine
 3. Install the downloaded package
@@ -9,8 +9,8 @@ This page explains how to install Python and the Jupyter editor in your machine.
    2. Type `python3 --version`
    3. You should get: `Python 3.8.2`
 
-# Install Jupyter
+## Install Jupyter
 1. Open a terminal/command prompt and type 
 `python3 -m pip install jupyterlab`
-3. Launch jupyter running from terminal/command prompt
+2. Launch jupyter running from terminal/command prompt
 `jupyter notebook` 
