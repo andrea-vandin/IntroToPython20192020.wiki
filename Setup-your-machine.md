@@ -25,3 +25,4 @@ This page explains how to install Python and the Jupyter editor in your machine.
 4. Navigate to a folder of your choice. On the top right click on New->Python 3
 5. Next to 'In []:' type `print('Hello, world!')`
 6. Click on Run. You should get:
+![Hello, world!](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/HelloWorld.PNG)
