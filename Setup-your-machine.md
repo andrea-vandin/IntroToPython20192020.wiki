@@ -6,9 +6,11 @@ This page explains how to install Python and the Jupyter editor in your machine.
 3. Install the downloaded package
     1. If requested, select 'Add Python to PATH'
 4. Test your Python installation
-   1. Open a terminal (Unix, Mac OS) or command prompt (Windows - just search for cmd)
-   2. Type `python3 --version`
-   3. You should get: `Python 3.8.2`
+   1. On Mac OS or Unix
+      1. ffff 
+Open a terminal (Unix, Mac OS) or command prompt (Windows - just search for cmd)
+   2. Type `python3 --version`. You should get: `Python 3.8.2`
+   3. Otherwise type `python --version`. You should get: `Python 3.8.2`
 
 ## Install Jupyter
 1. Open a terminal/command prompt 
