@@ -30,4 +30,4 @@ This page explains how to install Python and the Jupyter editor in your machine.
 5. Next to '[ ]:' type `print('Hello, world!')`
 ![Hello, world!](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/HelloWorldBefore.png)
 6. Click on the Run icon (the gray triangle above the editor). You should get:
-![Hello, world!](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/HelloWorld.PNG)
+![Hello, world!](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/HelloWorldAfter.png)
