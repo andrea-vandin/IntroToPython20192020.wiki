@@ -20,6 +20,7 @@ This page explains how to install Python and the Jupyter editor in your machine.
 4. It is convenient to install ipykernel and to add a new kernel for this course
    1. `python3 -m pip install ipykernel`
    2. `python3 -m ipykernel install --user --name=env_intro2python1920`
+   * NOTE: it is a way maintain your Python installation clean
 
 ## Test your system
 1. Open a terminal/command prompt
