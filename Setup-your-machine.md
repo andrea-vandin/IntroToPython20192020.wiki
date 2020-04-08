@@ -25,8 +25,8 @@ This page explains how to install Python and the Jupyter editor in your machine.
 1. Open a terminal/command prompt
 2. Launch jupyter typing `jupyter-lab`
 3. A web browser should open showing something like
-![A screenshot of jupyter](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter.PNG)
-4. Navigate to a folder of your choice. On the top right click on New->Python 3
-5. Next to 'In []:' type `print('Hello, world!')`
-6. Click on Run. You should get:
+![A screenshot of jupyter](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyterlab.png)
+4. Click on the Python logo with name env_intro2python1920
+5. Next to '[ ]:' type `print('Hello, world!')`
+6. Click on the Run icon ![A screenshot of jupyter](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/run.png). You should get:
 ![Hello, world!](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/HelloWorld.PNG)
