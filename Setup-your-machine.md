@@ -15,12 +15,12 @@ This page explains how to install Python and the Jupyter editor in your machine.
 ## Install Jupyter
 1. Open a terminal/command prompt 
 2. Install jupyter typing `python3 -m pip install jupyterlab`
-   * NOTE: Use either `python3` or `python` according to step 4 above
-3. Update pip if a warning is provided typing `python3 -m pip install --upgrade pip`
-4. It is convenient to install ipykernel and to add a new kernel for this course
+   * _NOTE: Use either `python3` or `python` according to step 4 above_
+3. [Optional] Update pip if a warning is provided typing `python3 -m pip install --upgrade pip`
+4. [Optional] It is convenient to install ipykernel and to add a new kernel for this course
    1. `python3 -m pip install ipykernel`
    2. `python3 -m ipykernel install --user --name=env_intro2python1920`
-   * NOTE: it is a way maintain your Python installation clean
+   * _NOTE: This will help you maintaining a clean Python installation_
 
 ## Test your system
 1. Open a terminal/command prompt
