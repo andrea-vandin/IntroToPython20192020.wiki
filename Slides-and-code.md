@@ -7,4 +7,5 @@
 ### Class 2:
 * [Slides](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/slides/02DataTypesAndOperations.pdf)
 * Juypter notebooks: 
-    * [Data types and operations](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/DataTypesAndOperations.ipynb) [[html]](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/DataTypesAndOperations.html)
+    * [Data types and operations](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/DataTypesAndOperations.ipynb) [[html]](
+https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/DataTypesAndOperations.html)
