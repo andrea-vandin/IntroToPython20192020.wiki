@@ -5,6 +5,6 @@
     * [Hello, world!](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/Helloworld.ipynb) [[pdf]](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/Helloworld.pdf)
 
 ### Class 2:
-* [Slides](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/slides/02DataTypes.pdf)
+* [Slides](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/slides/02DataTypesAndOperations.pdf)
 * Juypter notebooks: 
     * [Data types and operations](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/DataTypesAndOperations.ipynb) [[pdf]](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/DataTypesAndOperations.pdf)
