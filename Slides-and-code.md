@@ -2,7 +2,7 @@
 ### Class 1:
 * [Slides](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/slides/01introduction.pdf)
 * Juypter notebooks: 
-    * [Console IO and Variables](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb) [[html]](https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/01ConsoleIOandVariables.html)
+    * [Console I/O and Variables](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb) [[html]](https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/01ConsoleIOandVariables.html)
 
 ### Class 2:
 * [Slides](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/slides/02DataTypesAndOperations.pdf)
