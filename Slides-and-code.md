@@ -2,10 +2,10 @@
 ### Class 1:
 * [Slides](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/slides/01introduction.pdf)
 * Juypter notebooks: 
-    * [Hello, world!](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/Helloworld.ipynb) [[pdf]](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/Helloworld.pdf)
+    * [Console IO and Variables](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb) [[html]](https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/01ConsoleIOandVariables.html)
 
 ### Class 2:
 * [Slides](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/slides/02DataTypesAndOperations.pdf)
 * Juypter notebooks: 
-    * [Data types and operations](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/DataTypesAndOperations.ipynb) [[html]](
-https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/DataTypesAndOperations.html)
+    * [Data types and operations](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/02DataTypesAndOperations.ipynb) [[html]](
+https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/02DataTypesAndOperations.html)
