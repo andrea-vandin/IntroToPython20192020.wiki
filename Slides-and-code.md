@@ -11,3 +11,6 @@
 * Juypter notebooks: 
     * [Data types and operations](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/02DataTypesAndOperations.ipynb) [[html]](
 https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/02DataTypesAndOperations.html)
+
+### Images necessary in some of the notebooks
+* [images](https://github.com/andrea-vandin/IntroToPython20192020/tree/master/jupyter/jupyterNotebooks/images)
