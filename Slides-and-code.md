@@ -1,5 +1,3 @@
-## The registrations of our classes are available in our team in MS Teams
-
 ## Get the slides used in class
 ### Class 1:
 * [Slides](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/slides/01introduction.pdf)
@@ -18,3 +16,5 @@ https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython201
 
 ### Images necessary in some of the notebooks
 * [images](https://github.com/andrea-vandin/IntroToPython20192020/tree/master/jupyter/jupyterNotebooks/images)
+
+## NOTE: The registrations of our classes are available in our team in MS Teams
