@@ -17,7 +17,7 @@ https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython201
 ### Class 3:
 * [Slides](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/slides/03Collections.pdf)
 * Juypter notebooks: 
-    * [Collections](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/03Collections.ipynb) [[html]](
+    * [Collections](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/03Collections.ipynb) [[html]](
 https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/03Collections.html)
     * Created or modified in class
         * [Collections](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/03CollectionsInClass.ipynb) 
