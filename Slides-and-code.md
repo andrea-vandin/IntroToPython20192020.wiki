@@ -1,5 +1,5 @@
 ## Get the slides used in class
-### Class 1:
+### Class 1: 
 * [Slides](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/slides/01introduction.pdf)
 * Juypter notebooks: 
     * [Console I/O and Variables](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb) [[html]](https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/01ConsoleIOandVariables.html)
@@ -25,10 +25,10 @@ https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython201
 ### Class 4:
 * [Slides](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/slides/04ControlAndRepetitionStatements.pdf)
 * Juypter notebooks: 
-    * [Collections](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb) [[html]](
+    * [Control and repetition statements (if, loops)](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb) [[html]](
 https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/04ControlAndRepetitionStatements.html)
     * Created or modified in class
-        * [Collections](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/04ControlAndRepetitionStatementsInClass.ipynb) 
+        * [Control and repetition statements (if, loops)](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/04ControlAndRepetitionStatementsInClass.ipynb) 
 
 ### Images necessary in some of the notebooks
 * [images](https://github.com/andrea-vandin/IntroToPython20192020/tree/master/jupyter/jupyterNotebooks/images)
