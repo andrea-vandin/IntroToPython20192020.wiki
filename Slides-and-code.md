@@ -20,7 +20,15 @@ https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython201
     * [Collections](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/03Collections.ipynb) [[html]](
 https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/03Collections.html)
     * Created or modified in class
-        * [Collections](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/03CollectionsInClass.ipynb) 
+        * [Collections](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/03CollectionsInClass.ipynb)
+
+### Class 4:
+* [Slides](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/slides/04ControlAndRepetitionStatements.pdf)
+* Juypter notebooks: 
+    * [Collections](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb) [[html]](
+https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/04ControlAndRepetitionStatements.html)
+    * Created or modified in class
+        * [Collections](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/04ControlAndRepetitionStatementsInClass.ipynb) 
 
 ### Images necessary in some of the notebooks
 * [images](https://github.com/andrea-vandin/IntroToPython20192020/tree/master/jupyter/jupyterNotebooks/images)
