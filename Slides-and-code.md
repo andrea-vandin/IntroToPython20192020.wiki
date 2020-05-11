@@ -30,8 +30,9 @@ https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython201
     * Created or modified in class
         * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/04ControlAndRepetitionStatementsInClass.ipynb) 
 
-### Images, CSV files and other files necessary in some of the notebooks
+# Further material
+## Images, CSV files and other files necessary in some of the notebooks
 * [images](https://github.com/andrea-vandin/IntroToPython20192020/tree/master/jupyter/jupyterNotebooks/images)
 * [csv files](https://github.com/andrea-vandin/IntroToPython20192020/tree/master/jupyter/jupyterNotebooks/csv)
 
-## NOTE: The registrations of our classes are available in our team in MS Teams
+## The registrations of our classes are available in our team in MS Teams
