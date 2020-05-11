@@ -17,18 +17,18 @@ https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython201
 ### Class 3:
 * [Slides](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/slides/03Collections.pdf)
 * Juypter notebooks: 
-    * [Collections](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/03Collections.ipynb) [[html]](
+    * [Collections, & first taste of plots](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/03Collections.ipynb) [[html]](
 https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/03Collections.html)
     * Created or modified in class
-        * [Collections](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/03CollectionsInClass.ipynb)
+        * [Collections, & first taste of plots](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/03CollectionsInClass.ipynb)
 
 ### Class 4:
 * [Slides](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/slides/04ControlAndRepetitionStatements.pdf)
 * Juypter notebooks: 
-    * [Control and repetition statements (if, loops)](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb) [[html]](
+    * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb) [[html]](
 https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/04ControlAndRepetitionStatements.html)
     * Created or modified in class
-        * [Control and repetition statements (if, loops)](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/04ControlAndRepetitionStatementsInClass.ipynb) 
+        * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/04ControlAndRepetitionStatementsInClass.ipynb) 
 
 ### Images, CSV files and other files necessary in some of the notebooks
 * [images](https://github.com/andrea-vandin/IntroToPython20192020/tree/master/jupyter/jupyterNotebooks/images)
