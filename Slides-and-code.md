@@ -34,8 +34,11 @@ https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython201
 * Juypter notebooks: 
     * [Functions](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/05Functions.ipynb) [[html]](
 https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/05Functions.html)
+    * [WordCloudCOVID](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb) [[html]](
+https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/05WordCloudCovid.html)
     * Created or modified in class
         * [Functions](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/05FunctionsInClass.ipynb) 
+        * [WordCloudCOVID](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/05WordCloudCovidInClass.ipynb) 
 
 # Further material
 Images, CSV files and other files necessary in some of the notebooks
