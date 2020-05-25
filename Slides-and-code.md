@@ -32,7 +32,7 @@ https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython201
 
 ### Class 5:
 * Juypter notebooks: 
-    * [Functions](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/05Functions.ipynb) [[html]](
+    * [Functions and analysis of SIR models and creation of word clouds for online news](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/05Functions.ipynb) [[html]](
 https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/05Functions.html)
     * [WordCloudCOVID](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb) [[html]](
 https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/05WordCloudCovid.html)
