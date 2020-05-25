@@ -34,7 +34,7 @@ https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython201
 * Juypter notebooks: 
     * [Functions and applications to analysis of SIR models](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/05Functions.ipynb) [[html]](
 https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/05Functions.html)
-    * [Creation of word clouds for COVID-relatedd online news](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb) [[html]](
+    * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb) [[html]](
 https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/05WordCloudCovid.html)
     * Created or modified in class
         * [Functions and applications to analysis of SIR models](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/05FunctionsInClass.ipynb) 
