@@ -41,6 +41,13 @@ https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython201
         * [Functions and applications to analysis of SIR models](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/05FunctionsInClass.ipynb) 
         * [Creation of word clouds for COVID-related online news](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/05WordCloudCovidInClass.ipynb) 
 
+### Class 6:
+* Juypter notebooks: 
+    * [Modules, Exceptions, and Object-oriented Programming](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb) [[html]](
+https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/06ModulesExceptionsAndOOP.html)
+    * Created or modified in class
+        * [Modules, Exceptions, and Object-oriented Programming](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/06ModulesExceptionsAndOOPInClass.ipynb) 
+
 # Further material
 Images, CSV files and other files necessary in some of the notebooks
 * [images](https://github.com/andrea-vandin/IntroToPython20192020/tree/master/jupyter/jupyterNotebooks/images)
