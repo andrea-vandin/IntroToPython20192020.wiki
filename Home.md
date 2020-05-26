@@ -4,7 +4,7 @@ Please visit the pages on the right to find additional information and material.
 
 ---
 
-## Get the slides used in class
+## Get the slides and jupyter notebooks used in class
 ### Class 1: 
 * [Slides](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/slides/01introduction.pdf)
 * Juypter notebooks: 
