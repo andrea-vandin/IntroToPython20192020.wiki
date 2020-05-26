@@ -46,4 +46,4 @@ Images, CSV files and other files necessary in some of the notebooks
 * [csv files](https://github.com/andrea-vandin/IntroToPython20192020/tree/master/jupyter/jupyterNotebooks/csv)
 
 ---
-NOTE: The video registrations of our classes are available in our team in MS Teams
+NOTE: The video registrations of our classes and the results of the Kahoot quizzes are available in our team in MS Teams
