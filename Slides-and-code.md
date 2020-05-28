@@ -45,12 +45,12 @@ https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython201
 * Juypter notebooks: 
     * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb) [[html]](
 https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/06ModulesExceptionsAndOOP.html)
-    * Files imported from the main jupyter notebook to be put in the same folder of the main file.
-      * [Imported Python file](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/test_import_py.py)
-      * [Imported Jupyter notebook](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/test_import_py.ipynb)
-    * Files imported from the main jupyter notebook to be put in a folder named _otherpath_ placed in the same folder of the main file.
-        * [Imported Python file](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/test_import_py_Copy1.py)
-        * [Imported Jupyter notebook](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/test_import_py_Copy1.ipynb)
+       * Files imported from the main jupyter notebook to be put in the same folder of the main file.
+         * [Imported Python file](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/test_import_py.py)
+         * [Imported Jupyter notebook](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/test_import_py.ipynb)
+       * Files imported from the main jupyter notebook to be put in a folder named _otherpath_ placed in the same folder of the main file.
+           * [Imported Python file](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/test_import_py_Copy1.py)
+           * [Imported Jupyter notebook](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/test_import_py_Copy1.ipynb)
     * Created or modified in class
         * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/06ModulesExceptionsAndOOPInClass.ipynb) 
 
