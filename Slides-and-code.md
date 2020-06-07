@@ -54,6 +54,14 @@ https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython201
     * Created or modified in class
         * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/06ModulesExceptionsAndOOPInClass.ipynb) 
 
+### Class 7:
+* Juypter notebooks: 
+    * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/andrea-vandin/IntroToPython20192020/master/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb) [[html]](
+https://htmlpreview.github.io/?https://github.com/andrea-vandin/IntroToPython20192020/blob/master/jupyter/jupyterNotebooks/html/07NumPy_Pandas.html)
+    * Created or modified in class
+        * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://github.com/andrea-vandin/IntroToPython20192020/raw/master/jupyter/jupyterNotebooks/inclass/07NumPy_PandasInClass.ipynb) 
+
+
 # Further material
 Images, CSV files and other files necessary in some of the notebooks
 * [images](https://github.com/andrea-vandin/IntroToPython20192020/tree/master/jupyter/jupyterNotebooks/images)
